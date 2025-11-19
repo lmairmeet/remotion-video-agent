@@ -1,0 +1,235 @@
+{
+  "webinar_data": {
+    "webinar": {
+      "title": "Transform Your Marketing Strategy",
+      "subtitle": null,
+      "description": "Learn proven strategies to double your conversion rates",
+      "target_audience": null,
+      "key_takeaways": [],
+      "topics": []
+    },
+    "event": {
+      "date": "2024-12-15",
+      "time": "2:00 PM",
+      "timezone": "EST",
+      "duration_minutes": null,
+      "registration_url": "https://example.com/register"
+    },
+    "speakers": [
+      {
+        "name": "Sarah Chen",
+        "title": "Marketing Director",
+        "company": "TechCorp"
+      }
+    ],
+    "branding": {
+      "company_name": null,
+      "logo_url": null,
+      "primary_color": null,
+      "secondary_color": null
+    },
+    "metadata": {
+      "scraped_at": "2025-11-19T04:55:06.131391",
+      "source_url": "https://www.airmeet.com/e/e86a0050-a826-11f0-b861-052567e35a99",
+      "quality_score": 75
+    }
+  },
+  "script": {
+    "video_config": {
+      "total_duration_seconds": 30,
+      "target_platform": "instagram",
+      "aspect_ratio": "1:1",
+      "style": "professional"
+    },
+    "scenes": [
+      {
+        "id": 1,
+        "start_time": 0,
+        "duration": 3,
+        "narration": {
+          "text": "Are you ready to transform your marketing?",
+          "voice_style": "energetic",
+          "emphasis_words": [
+            "transform",
+            "ready"
+          ]
+        },
+        "visuals": {
+          "description": "Dynamic opening with animated text reveal and gradient background",
+          "type": "title_card",
+          "text_overlay": "Are you ready to...",
+          "animation_style": "zoom"
+        }
+      },
+      {
+        "id": 2,
+        "start_time": 3,
+        "duration": 5,
+        "narration": {
+          "text": "Most None face challenges that hold them back from reaching their full potential.",
+          "voice_style": "professional",
+          "emphasis_words": []
+        },
+        "visuals": {
+          "description": "Split screen showing problem visualization with concerned professionals",
+          "type": "action_shot",
+          "text_overlay": "The Challenge",
+          "animation_style": "slide_up"
+        }
+      },
+      {
+        "id": 3,
+        "start_time": 8,
+        "duration": 7,
+        "narration": {
+          "text": "Join Sarah Chen Marketing Director as they reveal proven strategies for success.",
+          "voice_style": "professional",
+          "emphasis_words": [
+            "Sarah Chen"
+          ]
+        },
+        "visuals": {
+          "description": "Speaker headshot with professional background, credentials appear",
+          "type": "speaker_intro",
+          "text_overlay": "Sarah Chen\nMarketing Director",
+          "show_speaker_image": true,
+          "animation_style": "fade_in"
+        }
+      },
+      {
+        "id": 5,
+        "start_time": 15,
+        "duration": 10,
+        "narration": {
+          "text": "Get proven strategies and practical insights you can apply right away.",
+          "voice_style": "professional",
+          "emphasis_words": [
+            "transform",
+            "results",
+            "success"
+          ]
+        },
+        "visuals": {
+          "description": "Dynamic montage of success imagery with upward trending graphs",
+          "type": "action_shot",
+          "text_overlay": "Transform Your Results",
+          "animation_style": "zoom"
+        }
+      },
+      {
+        "id": 7,
+        "start_time": 25,
+        "duration": 5,
+        "narration": {
+          "text": "Register now and secure your spot!",
+          "voice_style": "energetic",
+          "emphasis_words": [
+            "Register",
+            "now"
+          ]
+        },
+        "visuals": {
+          "description": "Bold CTA button with website URL and registration animation",
+          "type": "cta",
+          "text_overlay": "Register Now",
+          "animation_style": "pulse"
+        }
+      }
+    ],
+    "call_to_action": {
+      "text": "Register Now",
+      "url": "https://example.com/register",
+      "start_time": 27,
+      "duration": 3,
+      "style": "button"
+    },
+    "music_style": "corporate",
+    "pacing": "medium"
+  },
+  "scene_assets": {
+    "1": {
+      "narration": {
+        "scene_id": 1,
+        "audio_url": "storage/audio/fallback_scene_1.mp3",
+        "duration": 3,
+        "text": "Are you ready to transform your marketing?",
+        "start_time": 0,
+        "is_fallback": true
+      },
+      "video_clip": null,
+      "speaker_image": null
+    },
+    "2": {
+      "narration": {
+        "scene_id": 2,
+        "audio_url": "storage/audio/fallback_scene_2.mp3",
+        "duration": 5,
+        "text": "Most None face challenges that hold them back from reaching their full potential.",
+        "start_time": 3,
+        "is_fallback": true
+      },
+      "video_clip": null,
+      "speaker_image": null
+    },
+    "3": {
+      "narration": {
+        "scene_id": 3,
+        "audio_url": "storage/audio/fallback_scene_3.mp3",
+        "duration": 7,
+        "text": "Join Sarah Chen Marketing Director as they reveal proven strategies for success.",
+        "start_time": 8,
+        "is_fallback": true
+      },
+      "video_clip": null,
+      "speaker_image": null
+    },
+    "5": {
+      "narration": {
+        "scene_id": 5,
+        "audio_url": "storage/audio/fallback_scene_5.mp3",
+        "duration": 10,
+        "text": "Get proven strategies and practical insights you can apply right away.",
+        "start_time": 15,
+        "is_fallback": true
+      },
+      "video_clip": null,
+      "speaker_image": null
+    },
+    "7": {
+      "narration": {
+        "scene_id": 7,
+        "audio_url": "storage/audio/fallback_scene_7.mp3",
+        "duration": 5,
+        "text": "Register now and secure your spot!",
+        "start_time": 25,
+        "is_fallback": true
+      },
+      "video_clip": {
+        "scene_id": 7,
+        "clip_url": "fallback/scene_7.mp4",
+        "duration": 5,
+        "resolution": "1920x1080",
+        "format": "mp4",
+        "is_fallback": true
+      },
+      "speaker_image": null
+    }
+  },
+  "background_music": {
+    "audio_url": "storage/audio/music/corporate_modern_3.mp3",
+    "style": "corporate",
+    "volume_levels": {
+      "during_narration": 0.2,
+      "without_narration": 0.5
+    },
+    "loop": false,
+    "duration": 35,
+    "track_name": "corporate_modern_3.mp3"
+  },
+  "video_config": {
+    "total_duration_seconds": 30,
+    "target_platform": "instagram",
+    "aspect_ratio": "1:1",
+    "style": "professional"
+  }
+}
